@@ -1,0 +1,67 @@
+{
+  "episodes": [
+    {
+      "id": "ep001",
+      "title": "Welcome to Our Show",
+      "description": "In this inaugural episode, we introduce ourselves and what you can expect from this podcast.",
+      "publishedDate": "2025-10-01",
+      "duration": "45:00",
+      "imageUrl": "/images/episodes/ep001.svg",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+      "showNotes": "## Episode Notes\n\n- Introduction to hosts\n- What to expect from the show\n- Upcoming topics and guests"
+    },
+    {
+      "id": "ep002",
+      "title": "The Future of Technology",
+      "description": "We explore emerging trends in technology and their potential impact on society.",
+      "publishedDate": "2025-09-24",
+      "duration": "52:00",
+      "imageUrl": "/images/episodes/ep002.svg",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+      "showNotes": "## Episode Notes\n\n- AI and machine learning trends\n- Web3 and blockchain\n- Future of remote work"
+    },
+    {
+      "id": "ep003",
+      "title": "Building Sustainable Businesses",
+      "description": "Learn how modern businesses are adapting to environmental challenges.",
+      "publishedDate": "2025-09-17",
+      "duration": "48:00",
+      "imageUrl": "/images/episodes/ep003.svg",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+      "showNotes": "## Episode Notes\n\n- Sustainable business practices\n- Green technology\n- Corporate responsibility"
+    }
+  ],
+  "hosts": [
+    {
+      "id": "host1",
+      "name": "Jane Smith",
+      "bio": "Tech enthusiast and veteran podcaster with over 10 years of experience in the industry.",
+      "imageUrl": "/images/hosts/jane-smith.svg",
+      "socialLinks": {
+        "twitter": "https://twitter.com/janesmith",
+        "linkedin": "https://linkedin.com/in/janesmith",
+        "website": "https://janesmith.com"
+      }
+    },
+    {
+      "id": "host2",
+      "name": "Mark Johnson",
+      "bio": "Former software engineer turned business strategist, bringing technical expertise and business acumen to our discussions.",
+      "imageUrl": "/images/hosts/mark-johnson.svg",
+      "socialLinks": {
+        "twitter": "https://twitter.com/markjohnson",
+        "linkedin": "https://linkedin.com/in/markjohnson"
+      }
+    },
+    {
+      "id": "host3",
+      "name": "Sarah Chen",
+      "bio": "Innovation consultant and startup mentor with a passion for emerging technologies and sustainable business practices.",
+      "imageUrl": "/images/hosts/sarah-chen.svg",
+      "socialLinks": {
+        "linkedin": "https://linkedin.com/in/sarahchen",
+        "website": "https://sarahchen.co"
+      }
+    }
+  ]
+}
